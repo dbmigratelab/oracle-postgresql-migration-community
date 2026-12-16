@@ -1,0 +1,8 @@
+---
+all:
+  children:
+    migration_servers:
+      hosts:
+        migration_worker:
+          ansible_host: migration.example.net
+          ansible_user: ansible

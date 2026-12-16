@@ -1,0 +1,8 @@
+*.retry
+*.log
+.ansible/
+
+# Keep encrypted credentials and local secret files out of version control.
+vault.yml
+vault-*.yml
+*.vault

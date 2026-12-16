@@ -1,0 +1,27 @@
+# DOCUMENTATION EXAMPLE ONLY. Do not deploy this file as-is.
+# The executable source project renders the real configuration from variables.
+# Keep actual credentials in an external Ansible Vault file.
+
+ORACLE_DSN dbi:Oracle:host=oracle.example.net;service_name=ORCL;port=1521
+ORACLE_USER migration_readonly
+ORACLE_PWD REPLACE_WITH_VAULT_MANAGED_SECRET
+SCHEMA APP
+
+# These PostgreSQL settings are omitted for ASSESSMENT mode.
+PG_DSN dbi:Pg:dbname=appdb;host=postgres.example.net;port=5432
+PG_USER migration_user
+PG_PWD REPLACE_WITH_VAULT_MANAGED_SECRET
+PG_SCHEMA app
+SEARCH_PATH app
+
+USER_GRANTS 0
+EXPORT_SCHEMA 1
+CREATE_SCHEMA 0
+FILE_PER_CONSTRAINT 1
+FILE_PER_INDEX 1
+FILE_PER_FKEYS 1
+FILE_PER_TABLE 0
+FILE_PER_FUNCTION 0
+STOP_ON_ERROR 1
+TRUNCATE_TABLE 0
+PSQL_RELATIVE_PATH 1

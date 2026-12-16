@@ -1,0 +1,22 @@
+---
+# Illustrative values only. Adapt them to your environment.
+# Keep passwords in an external Ansible Vault file; never add secrets here.
+migration_type: ASSESSMENT
+
+oracle_host: oracle.example.net
+oracle_port: 1521
+oracle_service: ORCL
+oracle_user: migration_readonly
+oracle_schemas:
+  - APP
+
+postgres_host: postgres.example.net
+postgres_port: 5432
+postgres_db: appdb
+postgres_user: migration_user
+postgres_schema_map:
+  APP: app
+
+migration_home: /opt/oracle-postgresql-migration
+ora2pg_install_packages: false
+ora2pg_packages: []
