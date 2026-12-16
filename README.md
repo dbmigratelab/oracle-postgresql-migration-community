@@ -66,5 +66,3 @@ These files are illustrative documentation aids, not deployment-ready configurat
 Database Administrator – Oracle / PostgreSQL
 
 Creator and maintainer of the DBMigrateLab Oracle-to-PostgreSQL Migration Framework.
-
-**
